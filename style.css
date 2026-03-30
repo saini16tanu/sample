@@ -1,0 +1,211 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif;
+}
+nav{
+    width: 100vw;
+    height: 4.5rem;
+    display: flex;
+    flex-direction: row;
+justify-content: space-around;
+
+}
+#sec1{
+display: flex;
+align-items: center;
+justify-content: space-evenly;
+gap: 2em;
+}
+nav p:hover{
+    color: rgb(23, 125, 67) ;
+
+}
+#sec2{
+    display: flex;
+align-items: center;
+justify-content: space-around;
+gap: 10px;
+
+}
+#logo{
+height: 5rem;
+width: 8rem;
+margin: 1em;
+padding-bottom: 1em;
+}
+#bhar{
+    background-color: rgb(23, 125, 67);
+    width: 1.5em;
+    height: 1em;
+    border-radius: 1em;
+}
+#andar{
+    background-color: white;
+    border-radius: 50%;
+    height: 0.9em;
+    width: 1em;
+margin-left: 0.2em;
+margin-bottom: 8em;
+    border: none;
+
+}
+
+#book{
+  background-color: rgb(23, 125, 67);
+  color: #fff;
+  border-radius: 0.5em; 
+  font-size: 1.1rem; 
+
+padding: 0.3em 0.3em 0.3em 0.3em;
+}
+.blue{
+    color: rgb(33, 128, 182);
+}
+main{
+    display: flex;
+}
+main p{
+    margin-top: 2em ;
+color: grey;
+line-height: 1.5em;
+font-size: 1em;
+}
+#sect1{
+padding-top: 10em ;
+padding-left: 10em;
+width: 30rem;
+/* background-color: red; */
+}
+#sect1 h1{
+    font-size: xxx-large;
+}
+#sect2{
+    width: 20em;
+/* background-color: rgb(18, 1, 1); */
+
+}
+#sect2 img{
+    height: 45em;
+    width: 45em;
+    border-radius: 90%;
+    /* padding-left: 5em ; */
+    padding-right: 30em;
+
+    position: relative;
+    right: 35rem;
+}
+#spl{
+    margin-top: 2em;
+height: 2rem;
+width: 12rem;
+border-radius: 0.5em;
+    border: 0.1em black solid;
+    padding-top: 0.3em;
+    padding-left: 0.5em;
+}
+#hide{
+    top: 3em;
+    position: relative;
+
+/* visibility: hidden; */
+}
+
+
+#min{
+width: 100vw;
+height: 90vh;
+background-color: rgb(248, 250, 251) ;
+}
+#pro{
+display: flex;
+justify-content: center;
+align-items: center;
+margin-top: 2rem;
+font-weight: 600;
+padding-top: 2rem;
+}
+
+a{
+    text-decoration: none;
+    color: #848181;
+}
+img{
+    margin-left:30rem ;
+    margin-top: 2rem ;
+    height: 20rem;
+    width: 30rem;
+}
+.box{
+     line-height: 1.6em;
+    margin-top: 3rem; 
+    height: 20rem;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: flex-start;
+    background-color: rgb(248, 250, 251);
+}
+footer{
+    padding-top: 3rem;
+    margin-top: 10rem;
+    color: #fff;
+    height: 20rem;
+    background-color: rgb(2, 0, 4);
+    width: 100vw;
+    display: flex;
+    justify-content: space-evenly;
+    align-self: center;
+}
+footer h1 {
+    font-weight: 500;
+    font-size: 3rem;
+}
+
+#tick{
+    margin-top: 3rem;
+    display: flex;
+}
+#logo div{
+height: 2.5rem;
+width: 2.5rem;
+background-color: rgb(65, 57, 57);
+border-radius: 50%;
+font-size: 2.5rem;
+gap: 2rem;
+display: flex;
+justify-content: center;
+padding-bottom: 1rem;
+margin: auto;
+align-items: center;
+padding-top: .5rem;
+}
+#logo{
+    margin-top: 2rem;
+    display: flex;
+}
+#logo:hover{
+    border: .1em solid rgb(217, 184, 184);
+
+}
+.noo{
+    display: block;
+}
+#two{
+padding-top: 3rem;
+}
+#one{
+padding-top: 3rem;
+
+}
+b{
+    background:linear-gradient(90deg , red , blue);
+}
+
+a:hover{
+    border: .1em solid rgb(217, 184, 184);
+}
+#hi{
+    height: 90vh;
+    width: 50vw;
+    padding-right: 90rem;
+}
